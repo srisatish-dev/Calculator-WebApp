@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>\
+    <link rel="stylesheet"9 href="style.css">
+</head>
+<body>
+ 
+    <div class="main">
+
+        <div class="input">
+            <h2 class="pre-value" id="pre-value"></h2>
+            <div class="input-box" >
+                <input type="text" id="input" disabled>
+            </div>
+        </div>
+        <div class="buttons">
+            <div><button class="operators-2" onclick="ClearAll()">C</button></div>
+            <div><button class="operators-2" onclick="AppendChar('-')" id="-">-</button></div>
+            <div><button class="operators-2" onclick="AppendChar('00')" id="00">00</button></div>
+            <div><button class="operators" onclick="AppendChar('/')" id="/">&#247</button></div>
+            <div><button onclick="AppendChar('7')" id="7">7</button></div>
+            <div><button onclick="AppendChar('8')" id="8">8</button></div>
+            <div><button onclick="AppendChar('9')" 9">9</button></div>
+            <div><button class="operators" onclick="AppendChar('*')" id="*">&#215</button></div>
+            <div><button onclick="AppendChar('4')" id="4">4</button></div>
+            <div><button onclick="AppendChar('5')" id="5">5</button></div>
+            <div><button onclick="AppendChar('6')" id="6">6</button></div>
+            <div><button class="operators" onclick="AppendChar('-')" id="-">&#8722</button></div>
+            <div><button onclick="AppendChar('1')" id="1">1</button></div>
+            <div><button onclick="AppendChar('2')" id="2">2</button></div>
+            <div><button onclick="AppendChar('3')" id="3">3</button></div>
+            <div><button class="operators" onclick="AppendChar('+')" id="+">&#43</button></div>
+            <div><button style="font-size:hs 50px;" onclick="AppendChar('.')" id=".">.</button></div>
+            <div><button onclick="AppendChar('0')" id="0">0</button></div>
+            <div><button class="delete" onclick="AppendChar('<')">⟪</button></div>
+            <div><button class="operators" onclick="Evaluate()">&#61</button></div>
+        </div>
+
+    </div>
+<!-- ⟪  ⪡-->
+</body>
+
+<script src="/Calculator/script.js"></script>
+</html>
